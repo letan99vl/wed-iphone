@@ -1,4 +1,4 @@
-# Trần Phú Mobile — Danh mục Tết 2027
+# Trần Phú Mobile — Danh mục Noel 2026
 
 ## Bản danh mục tĩnh
 
