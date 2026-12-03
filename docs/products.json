@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "revision": 1796315407526,
+  "revision": 1796315421452,
   "products": [
     {
       "id": "f248d452-3970-4755-a8f4-911a4bec4468",
-      "name": "12 Pro Max",
+      "name": "12 ProMax",
       "category": "an",
       "condition": "Quốc tế",
       "price": 5200000,
@@ -16,7 +16,7 @@
       "warranty": "6 tháng",
       "limitations": "Quốc tế ẩn icl",
       "description": "Màn zin ám nhẹ",
-      "updated_at": 1796315406241,
+      "updated_at": 1796315419773,
       "images": [
         "product-images/f248d452-3970-4755-a8f4-911a4bec4468-e54a5fde-9252-4446-ae47-d55598953dc3.jpg",
         "product-images/f248d452-3970-4755-a8f4-911a4bec4468-17490fc8-42b0-48b1-8d86-6d00d608a8d1.jpg",
