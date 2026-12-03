@@ -1,4 +1,26 @@
 {
   "version": 1,
-  "products": []
+  "products": [
+    {
+      "id": "f0e1bc6a-72fd-40b3-b44f-e4ebb9eaa251",
+      "name": "13 Thường",
+      "category": "an",
+      "condition": "97%",
+      "price": 5200000,
+      "old_price": 0,
+      "storage": "128 GB",
+      "battery": 86,
+      "color": "trắng",
+      "stock": 1,
+      "warranty": "6 tháng",
+      "limitations": "quốc tế ẩn icl",
+      "description": "vỏ thay, màn đánh kính nhẹ",
+      "updated_at": 1796314237341,
+      "images": [
+        "product-images/f0e1bc6a-72fd-40b3-b44f-e4ebb9eaa251-4163e8de-bb79-424f-9909-f0e9a5573973.jpg",
+        "product-images/f0e1bc6a-72fd-40b3-b44f-e4ebb9eaa251-f89b8f2c-1780-41ef-a7d1-8b283e18d75a.jpg",
+        "product-images/f0e1bc6a-72fd-40b3-b44f-e4ebb9eaa251-5bfa5256-5595-408b-a299-3c6bffd6a932.jpg"
+      ]
+    }
+  ]
 }
