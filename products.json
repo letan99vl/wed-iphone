@@ -1,7 +1,28 @@
 {
   "version": 1,
-  "revision": 1796315020663,
+  "revision": 1796315141651,
   "products": [
+    {
+      "id": "496be599-8dce-4248-b512-5d312865a888",
+      "name": "14ProMax",
+      "category": "an",
+      "condition": "Quốc tế",
+      "price": 9500000,
+      "old_price": 0,
+      "storage": "128 GB",
+      "battery": 100,
+      "color": "Tím",
+      "stock": 1,
+      "warranty": "6 tháng",
+      "limitations": "Quốc tế ẩn icl",
+      "description": "Full zin",
+      "updated_at": 1796315134302,
+      "images": [
+        "product-images/496be599-8dce-4248-b512-5d312865a888-fe7bdbfb-de7d-4f7a-88a9-b58f31c3ae3b.jpg",
+        "product-images/496be599-8dce-4248-b512-5d312865a888-5ee8281d-0d92-4742-b99e-85801615bddf.jpg",
+        "product-images/496be599-8dce-4248-b512-5d312865a888-99da320a-8891-41d5-8cb9-fd61f94f250b.jpg"
+      ]
+    },
     {
       "id": "f0e1bc6a-72fd-40b3-b44f-e4ebb9eaa251",
       "name": "13 Thường",
