@@ -1,7 +1,28 @@
 {
   "version": 1,
-  "revision": 1796479543425,
+  "revision": 1796479763423,
   "products": [
+    {
+      "id": "afb2985c-8c60-436a-bc0a-297d9a3c3837",
+      "name": "14Prm 128Gb Quốc tế ẩn icl zin 10",
+      "category": "an",
+      "condition": "zin",
+      "price": 9500000,
+      "old_price": 0,
+      "storage": "128 GB",
+      "battery": 78,
+      "color": "tím",
+      "stock": 1,
+      "warranty": "6 tháng",
+      "limitations": "Quốc tế ẩn icl",
+      "description": "zin",
+      "updated_at": 1796479757249,
+      "images": [
+        "product-images/afb2985c-8c60-436a-bc0a-297d9a3c3837-b10ddc28-4654-4bb0-85b8-b5733a1f87d5.jpg",
+        "product-images/afb2985c-8c60-436a-bc0a-297d9a3c3837-3179c5b4-ab88-4b7c-b8e8-b56e8b498a17.jpg",
+        "product-images/afb2985c-8c60-436a-bc0a-297d9a3c3837-8f15db43-fea3-4fc8-a57a-1fe2736f9064.jpg"
+      ]
+    },
     {
       "id": "d2b4cea8-2768-4c1b-ab30-a4ecdeafe988",
       "name": "14Plus Quốc tế icl sạch màn soft oled 09",
