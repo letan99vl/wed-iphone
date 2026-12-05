@@ -1,7 +1,28 @@
 {
   "version": 1,
-  "revision": 1796482410817,
+  "revision": 1796482531600,
   "products": [
+    {
+      "id": "2ab8f5cf-4490-4867-a195-37225d0f6672",
+      "name": "14Prm 128Gb bypass màn oled 18",
+      "category": "bypass",
+      "condition": "bypass",
+      "price": 6500000,
+      "old_price": 0,
+      "storage": "128 GB",
+      "battery": 84,
+      "color": "tím",
+      "stock": 1,
+      "warranty": "6 tháng",
+      "limitations": "bypass",
+      "description": "",
+      "updated_at": 1796482525952,
+      "images": [
+        "product-images/2ab8f5cf-4490-4867-a195-37225d0f6672-c123383f-2a5e-4175-a83f-547646df84d3.jpg",
+        "product-images/2ab8f5cf-4490-4867-a195-37225d0f6672-279d0435-b98e-4b78-9d57-24afa77b16f9.jpg",
+        "product-images/2ab8f5cf-4490-4867-a195-37225d0f6672-873dcbe9-9838-4454-b653-cbda4f96103d.jpg"
+      ]
+    },
     {
       "id": "0b23930c-1bdd-4b07-b2b8-f6f08aadc291",
       "name": "14thuong lock ẩn không sử dụng sim full zin 18",
