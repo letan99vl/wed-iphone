@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "revision": 1796481012339,
+  "revision": 1796481027303,
   "products": [
     {
       "id": "9e8a4721-22d0-433c-bee4-17532764738c",
-      "name": "15Prm 256Gb bypass màn soft oled",
+      "name": "15Prm 256Gb bypass màn soft oled 12",
       "category": "an",
       "condition": "bypass",
       "price": 7800000,
@@ -16,7 +16,7 @@
       "warranty": "6 tháng",
       "limitations": "bypass",
       "description": "",
-      "updated_at": 1796481005951,
+      "updated_at": 1796481026067,
       "images": [
         "product-images/9e8a4721-22d0-433c-bee4-17532764738c-9a858abb-edbc-4b08-8272-25af12430459.jpg",
         "product-images/9e8a4721-22d0-433c-bee4-17532764738c-c11ad191-e84e-411b-9fbd-42b51c7acb97.jpg",
