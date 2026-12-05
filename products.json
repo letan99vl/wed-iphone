@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "revision": 1796481735650,
+  "revision": 1796481858846,
   "products": [
     {
       "id": "d135568f-013d-4212-a674-b065bf82a129",
       "name": "15thuong 128Gb bypass màn oled 16",
-      "category": "an",
+      "category": "bypass",
       "condition": "bypass",
       "price": 6400000,
       "old_price": 0,
@@ -16,7 +16,7 @@
       "warranty": "6 tháng",
       "limitations": "bypass",
       "description": "",
-      "updated_at": 1796481729856,
+      "updated_at": 1796481857757,
       "images": [
         "product-images/d135568f-013d-4212-a674-b065bf82a129-ea588a5d-876e-418d-9e80-b70468b887a3.jpg",
         "product-images/d135568f-013d-4212-a674-b065bf82a129-7d5ee1a2-5abc-4035-b8f6-f7d1bf0b393d.jpg",
