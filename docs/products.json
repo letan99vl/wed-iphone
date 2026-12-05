@@ -1,7 +1,29 @@
 {
   "version": 1,
-  "revision": 1796478536139,
+  "revision": 1796478737663,
   "products": [
+    {
+      "id": "3bca6658-8a19-4809-9721-5f2454bf6a55",
+      "name": "14Prm 256Gb Quốc tế ẩn icl full zin 05",
+      "category": "an",
+      "condition": "zin",
+      "price": 9800000,
+      "old_price": 0,
+      "storage": "256 GB",
+      "battery": 78,
+      "color": "tím",
+      "stock": 1,
+      "warranty": "6 tháng",
+      "limitations": "Quốc tế ẩn icl",
+      "description": "máy zin",
+      "updated_at": 1796478730319,
+      "images": [
+        "product-images/3bca6658-8a19-4809-9721-5f2454bf6a55-2fcc219b-175c-4be2-bd7d-928a44851f6d.jpg",
+        "product-images/3bca6658-8a19-4809-9721-5f2454bf6a55-1e6dfb59-5653-4edf-9a55-e90729836d6e.jpg",
+        "product-images/3bca6658-8a19-4809-9721-5f2454bf6a55-dd036cd7-9c18-4491-8881-b40801ffaa0f.jpg",
+        "product-images/3bca6658-8a19-4809-9721-5f2454bf6a55-eab6a6bc-7a27-4298-90f5-e3cabf165be9.jpg"
+      ]
+    },
     {
       "id": "cfe478e6-e688-4a16-a7b6-045b2ca69738",
       "name": "15Plus lock ẩn icl đã cnc khe sim, máy zin 04",
