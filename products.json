@@ -1,7 +1,28 @@
 {
   "version": 1,
-  "revision": 1796478425177,
+  "revision": 1796478536139,
   "products": [
+    {
+      "id": "cfe478e6-e688-4a16-a7b6-045b2ca69738",
+      "name": "15Plus lock ẩn icl đã cnc khe sim, máy zin 04",
+      "category": "an",
+      "condition": ".",
+      "price": 8000000,
+      "old_price": 0,
+      "storage": "",
+      "battery": 99,
+      "color": "đen",
+      "stock": 1,
+      "warranty": "6 tháng",
+      "limitations": "lock đã cnc khe sim",
+      "description": "",
+      "updated_at": 1796478529910,
+      "images": [
+        "product-images/cfe478e6-e688-4a16-a7b6-045b2ca69738-79326ad5-1ab0-4150-98e1-82458a4ae759.jpg",
+        "product-images/cfe478e6-e688-4a16-a7b6-045b2ca69738-f083cbf3-4037-4ae7-bf89-80119fa7d5ac.jpg",
+        "product-images/cfe478e6-e688-4a16-a7b6-045b2ca69738-67ec97dd-2a15-4001-ade0-8200cd7dc7e2.jpg"
+      ]
+    },
     {
       "id": "17462ca6-f58b-404c-af2f-6054aa42f925",
       "name": "14Prm 256Gb Quốc tế ẩn icl màn soft oled nứt 03",
