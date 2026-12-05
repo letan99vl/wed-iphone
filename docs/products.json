@@ -1,7 +1,28 @@
 {
   "version": 1,
-  "revision": 1796316768332,
+  "revision": 1796478182628,
   "products": [
+    {
+      "id": "f0e1bc6a-72fd-40b3-b44f-e4ebb9eaa251",
+      "name": "13 Thường 01",
+      "category": "an",
+      "condition": "Quốc tế",
+      "price": 5200000,
+      "old_price": 0,
+      "storage": "128 GB",
+      "battery": 86,
+      "color": "trắng",
+      "stock": 1,
+      "warranty": "6 tháng",
+      "limitations": "quốc tế ẩn icl",
+      "description": "vỏ thay, màn đánh kính nhẹ",
+      "updated_at": 1796478181573,
+      "images": [
+        "product-images/f0e1bc6a-72fd-40b3-b44f-e4ebb9eaa251-4163e8de-bb79-424f-9909-f0e9a5573973.jpg",
+        "product-images/f0e1bc6a-72fd-40b3-b44f-e4ebb9eaa251-f89b8f2c-1780-41ef-a7d1-8b283e18d75a.jpg",
+        "product-images/f0e1bc6a-72fd-40b3-b44f-e4ebb9eaa251-5bfa5256-5595-408b-a299-3c6bffd6a932.jpg"
+      ]
+    },
     {
       "id": "1bf74342-8f7e-41b7-9ce5-54e862d9be73",
       "name": "16Pro Quốc tế icl sạch màn hx",
@@ -84,27 +105,6 @@
         "product-images/496be599-8dce-4248-b512-5d312865a888-fe7bdbfb-de7d-4f7a-88a9-b58f31c3ae3b.jpg",
         "product-images/496be599-8dce-4248-b512-5d312865a888-5ee8281d-0d92-4742-b99e-85801615bddf.jpg",
         "product-images/496be599-8dce-4248-b512-5d312865a888-99da320a-8891-41d5-8cb9-fd61f94f250b.jpg"
-      ]
-    },
-    {
-      "id": "f0e1bc6a-72fd-40b3-b44f-e4ebb9eaa251",
-      "name": "13 Thường",
-      "category": "an",
-      "condition": "Quốc tế",
-      "price": 5200000,
-      "old_price": 0,
-      "storage": "128 GB",
-      "battery": 86,
-      "color": "trắng",
-      "stock": 1,
-      "warranty": "6 tháng",
-      "limitations": "quốc tế ẩn icl",
-      "description": "vỏ thay, màn đánh kính nhẹ",
-      "updated_at": 1796315019399,
-      "images": [
-        "product-images/f0e1bc6a-72fd-40b3-b44f-e4ebb9eaa251-4163e8de-bb79-424f-9909-f0e9a5573973.jpg",
-        "product-images/f0e1bc6a-72fd-40b3-b44f-e4ebb9eaa251-f89b8f2c-1780-41ef-a7d1-8b283e18d75a.jpg",
-        "product-images/f0e1bc6a-72fd-40b3-b44f-e4ebb9eaa251-5bfa5256-5595-408b-a299-3c6bffd6a932.jpg"
       ]
     }
   ]
