@@ -1,7 +1,27 @@
 {
   "version": 1,
-  "revision": 1796478891882,
+  "revision": 1796479223563,
   "products": [
+    {
+      "id": "7ab25f40-385f-4bc0-a18c-dd1351303d60",
+      "name": "14Prm 256Gb Quốc tế icl ẩn, màn soft oled 07",
+      "category": "an",
+      "condition": ".",
+      "price": 8700000,
+      "old_price": 0,
+      "storage": "256 GB",
+      "battery": 100,
+      "color": "tím",
+      "stock": 1,
+      "warranty": "6 tháng",
+      "limitations": "Quốc tế ẩn icl",
+      "description": "thay màn soft oled, pin thay 100",
+      "updated_at": 1796479219271,
+      "images": [
+        "product-images/7ab25f40-385f-4bc0-a18c-dd1351303d60-81fcf089-d292-4456-a931-82879f2b3fad.jpg",
+        "product-images/7ab25f40-385f-4bc0-a18c-dd1351303d60-41b4d49a-9c33-4560-82b9-2a003e6c970e.jpg"
+      ]
+    },
     {
       "id": "496be599-8dce-4248-b512-5d312865a888",
       "name": "14 ProMax Quốc tế ẩn zin 06",
