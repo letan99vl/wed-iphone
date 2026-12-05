@@ -1,7 +1,28 @@
 {
   "version": 1,
-  "revision": 1796481056161,
+  "revision": 1796481409296,
   "products": [
+    {
+      "id": "ff3c8a25-355f-46f2-8353-dadc52ce66d6",
+      "name": "15Prm 256Gb bypass màn soft oled 14",
+      "category": "bypass",
+      "condition": "bypass",
+      "price": 8000000,
+      "old_price": 0,
+      "storage": "256 GB",
+      "battery": 83,
+      "color": "titan",
+      "stock": 1,
+      "warranty": "6 tháng",
+      "limitations": "bypass",
+      "description": "",
+      "updated_at": 1796481403746,
+      "images": [
+        "product-images/ff3c8a25-355f-46f2-8353-dadc52ce66d6-9da35b76-8b12-418d-9bb6-84f27d8e3561.jpg",
+        "product-images/ff3c8a25-355f-46f2-8353-dadc52ce66d6-504194ae-c3d8-49f1-aeaf-6c18d034329a.jpg",
+        "product-images/ff3c8a25-355f-46f2-8353-dadc52ce66d6-c93de261-171f-43e2-aef6-1af8680b6566.jpg"
+      ]
+    },
     {
       "id": "b3a6961f-49a1-4ccd-ad1b-20a7eba78cd8",
       "name": "15Pro 256Gb Bypass màn fhd, pin 84 11",
