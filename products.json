@@ -1,7 +1,28 @@
 {
   "version": 1,
-  "revision": 1796481872531,
+  "revision": 1796481987960,
   "products": [
+    {
+      "id": "53ffc7c0-857f-423c-8ab3-1adc7dc43c62",
+      "name": "14Pro 256Gb bypass màn oled 17",
+      "category": "bypass",
+      "condition": "bypass",
+      "price": 6000000,
+      "old_price": 0,
+      "storage": "",
+      "battery": 92,
+      "color": "",
+      "stock": 1,
+      "warranty": "6 tháng",
+      "limitations": "bypass",
+      "description": "",
+      "updated_at": 1796481981980,
+      "images": [
+        "product-images/53ffc7c0-857f-423c-8ab3-1adc7dc43c62-7df33a77-5eb8-4834-86fb-1d440faccf48.jpg",
+        "product-images/53ffc7c0-857f-423c-8ab3-1adc7dc43c62-108c8597-5b2e-43b5-96e6-9ff3176110b0.jpg",
+        "product-images/53ffc7c0-857f-423c-8ab3-1adc7dc43c62-8dd110e0-938e-44de-8a5b-d3b3c97629c4.jpg"
+      ]
+    },
     {
       "id": "dfb8a964-e985-4b39-8abd-8ac7cb6d4db6",
       "name": "15thuong 128Gb bypass màn zin 15",
