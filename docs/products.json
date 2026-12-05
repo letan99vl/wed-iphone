@@ -1,7 +1,28 @@
 {
   "version": 1,
-  "revision": 1796478737663,
+  "revision": 1796478891882,
   "products": [
+    {
+      "id": "496be599-8dce-4248-b512-5d312865a888",
+      "name": "14 ProMax Quốc tế ẩn zin 06",
+      "category": "an",
+      "condition": "Quốc tế",
+      "price": 9500000,
+      "old_price": 0,
+      "storage": "128 GB",
+      "battery": 100,
+      "color": "Tím",
+      "stock": 1,
+      "warranty": "6 tháng",
+      "limitations": "Quốc tế ẩn icl",
+      "description": "Full zin",
+      "updated_at": 1796478890934,
+      "images": [
+        "product-images/496be599-8dce-4248-b512-5d312865a888-fe7bdbfb-de7d-4f7a-88a9-b58f31c3ae3b.jpg",
+        "product-images/496be599-8dce-4248-b512-5d312865a888-5ee8281d-0d92-4742-b99e-85801615bddf.jpg",
+        "product-images/496be599-8dce-4248-b512-5d312865a888-99da320a-8891-41d5-8cb9-fd61f94f250b.jpg"
+      ]
+    },
     {
       "id": "3bca6658-8a19-4809-9721-5f2454bf6a55",
       "name": "14Prm 256Gb Quốc tế ẩn icl full zin 05",
@@ -127,27 +148,6 @@
         "product-images/d2b4cea8-2768-4c1b-ab30-a4ecdeafe988-9de69bd0-3644-40ce-a7be-8893aeb76c2b.jpg",
         "product-images/d2b4cea8-2768-4c1b-ab30-a4ecdeafe988-5a4b541f-915d-4fcb-a539-9bde720a900b.jpg",
         "product-images/d2b4cea8-2768-4c1b-ab30-a4ecdeafe988-5d146461-1194-4519-8a63-c6b6fb1bdef3.jpg"
-      ]
-    },
-    {
-      "id": "496be599-8dce-4248-b512-5d312865a888",
-      "name": "14 ProMax Quốc tế ẩn zin",
-      "category": "an",
-      "condition": "Quốc tế",
-      "price": 9500000,
-      "old_price": 0,
-      "storage": "128 GB",
-      "battery": 100,
-      "color": "Tím",
-      "stock": 1,
-      "warranty": "6 tháng",
-      "limitations": "Quốc tế ẩn icl",
-      "description": "Full zin",
-      "updated_at": 1796315454379,
-      "images": [
-        "product-images/496be599-8dce-4248-b512-5d312865a888-fe7bdbfb-de7d-4f7a-88a9-b58f31c3ae3b.jpg",
-        "product-images/496be599-8dce-4248-b512-5d312865a888-5ee8281d-0d92-4742-b99e-85801615bddf.jpg",
-        "product-images/496be599-8dce-4248-b512-5d312865a888-99da320a-8891-41d5-8cb9-fd61f94f250b.jpg"
       ]
     }
   ]
