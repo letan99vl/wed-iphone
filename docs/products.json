@@ -1,7 +1,28 @@
 {
   "version": 1,
-  "revision": 1796478206910,
+  "revision": 1796478333866,
   "products": [
+    {
+      "id": "17462ca6-f58b-404c-af2f-6054aa42f925",
+      "name": "14Prm 256Gb Quốc tế ẩn icl màn soft oled nứt",
+      "category": "an",
+      "condition": "vỡ màn",
+      "price": 6200000,
+      "old_price": 0,
+      "storage": "256 GB",
+      "battery": 79,
+      "color": "tím",
+      "stock": 1,
+      "warranty": "6 tháng phần cứng",
+      "limitations": "Quốc tế ẩn icl",
+      "description": "màn soft oled vỡ",
+      "updated_at": 1796478326316,
+      "images": [
+        "product-images/17462ca6-f58b-404c-af2f-6054aa42f925-f9c07785-01d4-4713-8c0d-d64002b373f5.jpg",
+        "product-images/17462ca6-f58b-404c-af2f-6054aa42f925-1e390acf-b873-4ddc-bc20-1fde6cd9c7ce.jpg",
+        "product-images/17462ca6-f58b-404c-af2f-6054aa42f925-5dd8e285-1e68-48e7-ac85-e1be67408692.jpg"
+      ]
+    },
     {
       "id": "f248d452-3970-4755-a8f4-911a4bec4468",
       "name": "12 ProMax Quốc tế ẩn zin 02",
