@@ -1,7 +1,28 @@
 {
   "version": 1,
-  "revision": 1796481987960,
+  "revision": 1796482392645,
   "products": [
+    {
+      "id": "0b23930c-1bdd-4b07-b2b8-f6f08aadc291",
+      "name": "14thuong lock ẩn không sử dụng sim full zin",
+      "category": "bypass",
+      "condition": "zin",
+      "price": 4700000,
+      "old_price": 0,
+      "storage": "",
+      "battery": 86,
+      "color": "xanh",
+      "stock": 1,
+      "warranty": "6 tháng",
+      "limitations": "lock ẩn ko sài sim",
+      "description": "",
+      "updated_at": 1796482387044,
+      "images": [
+        "product-images/0b23930c-1bdd-4b07-b2b8-f6f08aadc291-7969b781-8e7e-43ba-b44d-f1c8b334a5a0.jpg",
+        "product-images/0b23930c-1bdd-4b07-b2b8-f6f08aadc291-5d1af81b-17c9-4fd7-abf2-0a1b0bbebe10.jpg",
+        "product-images/0b23930c-1bdd-4b07-b2b8-f6f08aadc291-1a5bce8f-fe4e-4890-81a5-e077be74b7ad.jpg"
+      ]
+    },
     {
       "id": "53ffc7c0-857f-423c-8ab3-1adc7dc43c62",
       "name": "14Pro 256Gb bypass màn oled 17",
