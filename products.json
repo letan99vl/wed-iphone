@@ -1,7 +1,28 @@
 {
   "version": 1,
-  "revision": 1796547711167,
+  "revision": 1796560454967,
   "products": [
+    {
+      "id": "3add94dc-ea8c-4052-8ddd-c09403ec18f2",
+      "name": "16Prm 256Gb lock icl sạch đã độ eid quét như quốc tế, màn soft oled 45",
+      "category": "quocte",
+      "condition": "icl sạch",
+      "price": 14000000,
+      "old_price": 0,
+      "storage": "256 GB",
+      "battery": 90,
+      "color": "đen",
+      "stock": 1,
+      "warranty": "6 tháng",
+      "limitations": "đã độ eid quét như quốc tế",
+      "description": "",
+      "updated_at": 1796560449064,
+      "images": [
+        "product-images/3add94dc-ea8c-4052-8ddd-c09403ec18f2-914a7d6b-ce2f-426e-83f7-c5ad5002d1a7.jpg",
+        "product-images/3add94dc-ea8c-4052-8ddd-c09403ec18f2-2e61bb40-137c-4ff9-920b-0c2e3edf0840.jpg",
+        "product-images/3add94dc-ea8c-4052-8ddd-c09403ec18f2-744bd4e0-9138-46ae-9246-28f42b2df8d1.jpg"
+      ]
+    },
     {
       "id": "509374f3-f89c-466f-95da-78e32130a4de",
       "name": "16Pro 128Gb bypass màn hx 44",
