@@ -1,7 +1,28 @@
 {
   "version": 1,
-  "revision": 1796544243673,
+  "revision": 1796545802146,
   "products": [
+    {
+      "id": "ebf47fdb-b846-4de3-9ab4-f3b042651f43",
+      "name": "14Pro 256Gb bypass màn fhd 25",
+      "category": "an",
+      "condition": "bypass",
+      "price": 5500000,
+      "old_price": 0,
+      "storage": "256 GB",
+      "battery": 85,
+      "color": "vàng",
+      "stock": 1,
+      "warranty": "6 tháng",
+      "limitations": "",
+      "description": "",
+      "updated_at": 1796545795295,
+      "images": [
+        "product-images/ebf47fdb-b846-4de3-9ab4-f3b042651f43-2d218331-814a-4833-af0f-1e3e7a253b9f.jpg",
+        "product-images/ebf47fdb-b846-4de3-9ab4-f3b042651f43-a0a2f337-af6c-47e2-8710-3cd66060d6aa.jpg",
+        "product-images/ebf47fdb-b846-4de3-9ab4-f3b042651f43-0b827ee7-65bd-42ef-bb0a-ed6bc8a47015.jpg"
+      ]
+    },
     {
       "id": "c522564d-574c-4088-a401-cc2fd5253a96",
       "name": "12Thuong 64Gb Lock ẩn đã cnc zin 24",
