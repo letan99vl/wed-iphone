@@ -1,7 +1,28 @@
 {
   "version": 1,
-  "revision": 1796546276900,
+  "revision": 1796546740217,
   "products": [
+    {
+      "id": "83498d09-d5b3-471e-b6a7-0e5afbd987cc",
+      "name": "14Pro 128Gb bypass màn oled vỡ lưng 40",
+      "category": "bypass",
+      "condition": "bypass",
+      "price": 5700000,
+      "old_price": 0,
+      "storage": "128 GB",
+      "battery": 90,
+      "color": "tím",
+      "stock": 1,
+      "warranty": "6 tháng",
+      "limitations": "bypass",
+      "description": "",
+      "updated_at": 1796546733473,
+      "images": [
+        "product-images/83498d09-d5b3-471e-b6a7-0e5afbd987cc-1b925cb1-c717-4907-81c5-84c0318626b0.jpg",
+        "product-images/83498d09-d5b3-471e-b6a7-0e5afbd987cc-ea4972c2-fd3e-4b42-b46c-49b79bfe952d.jpg",
+        "product-images/83498d09-d5b3-471e-b6a7-0e5afbd987cc-4aa1f277-3d92-43a7-99c5-76546d2bdaed.jpg"
+      ]
+    },
     {
       "id": "8cccae53-c0fa-46a5-8269-4676b519a983",
       "name": "14Prm 128Gb bypass màn oled 28",
