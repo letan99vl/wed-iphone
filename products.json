@@ -1,7 +1,28 @@
 {
   "version": 1,
-  "revision": 1796543870318,
+  "revision": 1796544074611,
   "products": [
+    {
+      "id": "f83b8c7a-b7aa-45b6-8534-6d9df76c9b18",
+      "name": "15Pro 256Gb bypass màn oled 23",
+      "category": "bypass",
+      "condition": "bypass",
+      "price": 7200000,
+      "old_price": 0,
+      "storage": "256 GB",
+      "battery": 79,
+      "color": "titan",
+      "stock": 1,
+      "warranty": "6 tháng",
+      "limitations": "bypass",
+      "description": "",
+      "updated_at": 1796544068316,
+      "images": [
+        "product-images/f83b8c7a-b7aa-45b6-8534-6d9df76c9b18-a8ed25a9-21f4-4d7f-8578-1002f7ae50d7.jpg",
+        "product-images/f83b8c7a-b7aa-45b6-8534-6d9df76c9b18-db258995-61e8-4b44-9368-6cc7f2bc7278.jpg",
+        "product-images/f83b8c7a-b7aa-45b6-8534-6d9df76c9b18-ff974967-0e1b-4415-b1b4-acb179d1961c.jpg"
+      ]
+    },
     {
       "id": "a5ef085b-06e7-47d3-ab0b-fa98a35c3c73",
       "name": "15Prm 256Gb bypass màn soft oled mực 22",
