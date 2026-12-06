@@ -1,7 +1,28 @@
 {
   "version": 1,
-  "revision": 1796482558263,
+  "revision": 1796543485187,
   "products": [
+    {
+      "id": "1bd3d1e2-b70a-45b7-8ce5-f3a78d5ad7a4",
+      "name": "16Prm 256Gb bypass màn soft oled 20",
+      "category": "bypass",
+      "condition": "bypass",
+      "price": 9500000,
+      "old_price": 0,
+      "storage": "256 GB",
+      "battery": 92,
+      "color": "đen",
+      "stock": 1,
+      "warranty": "6 thabgs",
+      "limitations": "bypass",
+      "description": "",
+      "updated_at": 1796543479237,
+      "images": [
+        "product-images/1bd3d1e2-b70a-45b7-8ce5-f3a78d5ad7a4-edee827a-82fd-4b2b-9d09-0acac728e046.jpg",
+        "product-images/1bd3d1e2-b70a-45b7-8ce5-f3a78d5ad7a4-f70f3069-4dd5-4224-a643-f04ef2905a83.jpg",
+        "product-images/1bd3d1e2-b70a-45b7-8ce5-f3a78d5ad7a4-be80a188-5ae4-4d7f-b2bf-4b7d2d015ba6.jpg"
+      ]
+    },
     {
       "id": "2ab8f5cf-4490-4867-a195-37225d0f6672",
       "name": "14Prm 128Gb bypass màn oled 19",
