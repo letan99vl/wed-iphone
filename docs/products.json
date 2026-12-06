@@ -1,7 +1,28 @@
 {
   "version": 1,
-  "revision": 1796543485187,
+  "revision": 1796543727469,
   "products": [
+    {
+      "id": "c667491b-db82-419d-bb97-f280314b1900",
+      "name": "13Prm 128Gb bypass màn lcd 21",
+      "category": "an",
+      "condition": "bypass",
+      "price": 4500000,
+      "old_price": 0,
+      "storage": "",
+      "battery": 76,
+      "color": "xanh lá",
+      "stock": 1,
+      "warranty": "6 tháng",
+      "limitations": "bypass",
+      "description": "",
+      "updated_at": 1796543720172,
+      "images": [
+        "product-images/c667491b-db82-419d-bb97-f280314b1900-fb38fa36-f6ca-4cb3-b4bc-3ab4d2e68591.jpg",
+        "product-images/c667491b-db82-419d-bb97-f280314b1900-12b1e1c0-a639-4ecb-b9e1-a2da92de8c4b.jpg",
+        "product-images/c667491b-db82-419d-bb97-f280314b1900-34663add-4b99-4d25-abd5-5d1274de67f9.jpg"
+      ]
+    },
     {
       "id": "1bd3d1e2-b70a-45b7-8ce5-f3a78d5ad7a4",
       "name": "16Prm 256Gb bypass màn soft oled 20",
