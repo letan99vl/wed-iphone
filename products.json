@@ -1,7 +1,28 @@
 {
   "version": 1,
-  "revision": 1796544074611,
+  "revision": 1796544243673,
   "products": [
+    {
+      "id": "c522564d-574c-4088-a401-cc2fd5253a96",
+      "name": "12Thuong 64Gb Lock ẩn đã cnc zin 24",
+      "category": "an",
+      "condition": "99",
+      "price": 4000000,
+      "old_price": 0,
+      "storage": "64 GB",
+      "battery": 97,
+      "color": "đen",
+      "stock": 1,
+      "warranty": "6 tháng",
+      "limitations": "Quốc tế ẩn icl",
+      "description": "zin",
+      "updated_at": 1796544237682,
+      "images": [
+        "product-images/c522564d-574c-4088-a401-cc2fd5253a96-e8e2c70e-a06e-47e3-8191-c111e2f66018.jpg",
+        "product-images/c522564d-574c-4088-a401-cc2fd5253a96-fde562ce-3cdc-46ad-9e64-7b8cb124c3bf.jpg",
+        "product-images/c522564d-574c-4088-a401-cc2fd5253a96-50a60cf7-d769-41d6-9d9b-7939e5a3d43c.jpg"
+      ]
+    },
     {
       "id": "f83b8c7a-b7aa-45b6-8534-6d9df76c9b18",
       "name": "15Pro 256Gb bypass màn oled 23",
