@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "revision": 1796545802146,
+  "revision": 1796545872392,
   "products": [
     {
       "id": "ebf47fdb-b846-4de3-9ab4-f3b042651f43",
       "name": "14Pro 256Gb bypass màn fhd 25",
-      "category": "an",
+      "category": "bypass",
       "condition": "bypass",
       "price": 5500000,
       "old_price": 0,
@@ -16,7 +16,7 @@
       "warranty": "6 tháng",
       "limitations": "",
       "description": "",
-      "updated_at": 1796545795295,
+      "updated_at": 1796545870868,
       "images": [
         "product-images/ebf47fdb-b846-4de3-9ab4-f3b042651f43-2d218331-814a-4833-af0f-1e3e7a253b9f.jpg",
         "product-images/ebf47fdb-b846-4de3-9ab4-f3b042651f43-a0a2f337-af6c-47e2-8710-3cd66060d6aa.jpg",
