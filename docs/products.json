@@ -1,7 +1,28 @@
 {
   "version": 1,
-  "revision": 1796545872392,
+  "revision": 1796545960412,
   "products": [
+    {
+      "id": "6d2e1f45-3d4b-440a-a9c8-4711665fda4a",
+      "name": "14Pro 256Gb bypass màn oled, lưng nứt nhẹ 26",
+      "category": "bypass",
+      "condition": "bypass",
+      "price": 5900000,
+      "old_price": 0,
+      "storage": "256 GB",
+      "battery": 100,
+      "color": "",
+      "stock": 1,
+      "warranty": "6 tháng",
+      "limitations": "bypass",
+      "description": "",
+      "updated_at": 1796545950238,
+      "images": [
+        "product-images/6d2e1f45-3d4b-440a-a9c8-4711665fda4a-c9dfe0be-10e7-457a-8ced-1be5b8b27b1e.jpg",
+        "product-images/6d2e1f45-3d4b-440a-a9c8-4711665fda4a-3c991da1-d6b5-45dc-b68e-b7232df74573.jpg",
+        "product-images/6d2e1f45-3d4b-440a-a9c8-4711665fda4a-2f3cdc1e-ceb7-446a-8501-373726b21006.jpg"
+      ]
+    },
     {
       "id": "ebf47fdb-b846-4de3-9ab4-f3b042651f43",
       "name": "14Pro 256Gb bypass màn fhd 25",
