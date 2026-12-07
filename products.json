@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "revision": 1796560454967,
+  "revision": 1796656256844,
   "products": [
     {
       "id": "3add94dc-ea8c-4052-8ddd-c09403ec18f2",
@@ -546,27 +546,6 @@
         "product-images/cfe478e6-e688-4a16-a7b6-045b2ca69738-79326ad5-1ab0-4150-98e1-82458a4ae759.jpg",
         "product-images/cfe478e6-e688-4a16-a7b6-045b2ca69738-f083cbf3-4037-4ae7-bf89-80119fa7d5ac.jpg",
         "product-images/cfe478e6-e688-4a16-a7b6-045b2ca69738-67ec97dd-2a15-4001-ade0-8200cd7dc7e2.jpg"
-      ]
-    },
-    {
-      "id": "17462ca6-f58b-404c-af2f-6054aa42f925",
-      "name": "14Prm 256Gb Quốc tế ẩn icl màn soft oled nứt 03",
-      "category": "an",
-      "condition": "vỡ màn",
-      "price": 6200000,
-      "old_price": 0,
-      "storage": "256 GB",
-      "battery": 79,
-      "color": "tím",
-      "stock": 1,
-      "warranty": "6 tháng phần cứng",
-      "limitations": "Quốc tế ẩn icl",
-      "description": "màn soft oled vỡ",
-      "updated_at": 1796478347773,
-      "images": [
-        "product-images/17462ca6-f58b-404c-af2f-6054aa42f925-f9c07785-01d4-4713-8c0d-d64002b373f5.jpg",
-        "product-images/17462ca6-f58b-404c-af2f-6054aa42f925-1e390acf-b873-4ddc-bc20-1fde6cd9c7ce.jpg",
-        "product-images/17462ca6-f58b-404c-af2f-6054aa42f925-5dd8e285-1e68-48e7-ac85-e1be67408692.jpg"
       ]
     },
     {
