@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "revision": 1796656256844,
+  "revision": 1796656267556,
   "products": [
     {
       "id": "3add94dc-ea8c-4052-8ddd-c09403ec18f2",
@@ -357,27 +357,6 @@
         "product-images/ff3c8a25-355f-46f2-8353-dadc52ce66d6-9da35b76-8b12-418d-9bb6-84f27d8e3561.jpg",
         "product-images/ff3c8a25-355f-46f2-8353-dadc52ce66d6-504194ae-c3d8-49f1-aeaf-6c18d034329a.jpg",
         "product-images/ff3c8a25-355f-46f2-8353-dadc52ce66d6-c93de261-171f-43e2-aef6-1af8680b6566.jpg"
-      ]
-    },
-    {
-      "id": "b3a6961f-49a1-4ccd-ad1b-20a7eba78cd8",
-      "name": "15Pro 256Gb Bypass màn fhd, pin 84 11",
-      "category": "bypass",
-      "condition": ".",
-      "price": 5800000,
-      "old_price": 0,
-      "storage": "",
-      "battery": 84,
-      "color": "đen",
-      "stock": 1,
-      "warranty": "phần cứng 6 tháng",
-      "limitations": "màn fhd",
-      "description": "",
-      "updated_at": 1796481055047,
-      "images": [
-        "product-images/b3a6961f-49a1-4ccd-ad1b-20a7eba78cd8-5b96be05-aff3-48e4-bb5d-6a749aa84e2a.jpg",
-        "product-images/b3a6961f-49a1-4ccd-ad1b-20a7eba78cd8-d7017de9-24eb-4744-ad4e-0af392fa966a.jpg",
-        "product-images/b3a6961f-49a1-4ccd-ad1b-20a7eba78cd8-ebe53c7f-d142-47f2-b13d-56d41c2a8792.jpg"
       ]
     },
     {
