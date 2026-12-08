@@ -1,7 +1,28 @@
 {
   "version": 1,
-  "revision": 1796656267556,
+  "revision": 1796744424861,
   "products": [
+    {
+      "id": "9a2633b1-19a4-4f4a-9db2-7e1966cc7d9d",
+      "name": "12Prm Quốc tế icl zin 46",
+      "category": "an",
+      "condition": ".",
+      "price": 5500000,
+      "old_price": 0,
+      "storage": "128 GB",
+      "battery": 100,
+      "color": "trắng",
+      "stock": 1,
+      "warranty": "6 tháng",
+      "limitations": "Quốc tế ẩn icl",
+      "description": "",
+      "updated_at": 1796744419280,
+      "images": [
+        "product-images/9a2633b1-19a4-4f4a-9db2-7e1966cc7d9d-eaeb934a-96a3-4b9f-9d85-ff7c00c40ff9.jpg",
+        "product-images/9a2633b1-19a4-4f4a-9db2-7e1966cc7d9d-bcc894c6-2a3e-4a42-8e7a-0628b7b79a4c.jpg",
+        "product-images/9a2633b1-19a4-4f4a-9db2-7e1966cc7d9d-4438245b-a3fd-48df-a509-eb9b2e64aeae.jpg"
+      ]
+    },
     {
       "id": "3add94dc-ea8c-4052-8ddd-c09403ec18f2",
       "name": "16Prm 256Gb lock icl sạch đã độ eid quét như quốc tế, màn soft oled 45",
