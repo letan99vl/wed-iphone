@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "revision": 1796744443434,
+  "revision": 1796744465185,
   "products": [
     {
       "id": "9a2633b1-19a4-4f4a-9db2-7e1966cc7d9d",
@@ -168,27 +168,6 @@
         "product-images/c522564d-574c-4088-a401-cc2fd5253a96-e8e2c70e-a06e-47e3-8191-c111e2f66018.jpg",
         "product-images/c522564d-574c-4088-a401-cc2fd5253a96-fde562ce-3cdc-46ad-9e64-7b8cb124c3bf.jpg",
         "product-images/c522564d-574c-4088-a401-cc2fd5253a96-50a60cf7-d769-41d6-9d9b-7939e5a3d43c.jpg"
-      ]
-    },
-    {
-      "id": "f83b8c7a-b7aa-45b6-8534-6d9df76c9b18",
-      "name": "15Pro 256Gb bypass màn oled 23",
-      "category": "bypass",
-      "condition": "bypass",
-      "price": 7200000,
-      "old_price": 0,
-      "storage": "256 GB",
-      "battery": 79,
-      "color": "titan",
-      "stock": 1,
-      "warranty": "6 tháng",
-      "limitations": "bypass",
-      "description": "",
-      "updated_at": 1796544068316,
-      "images": [
-        "product-images/f83b8c7a-b7aa-45b6-8534-6d9df76c9b18-a8ed25a9-21f4-4d7f-8578-1002f7ae50d7.jpg",
-        "product-images/f83b8c7a-b7aa-45b6-8534-6d9df76c9b18-db258995-61e8-4b44-9368-6cc7f2bc7278.jpg",
-        "product-images/f83b8c7a-b7aa-45b6-8534-6d9df76c9b18-ff974967-0e1b-4415-b1b4-acb179d1961c.jpg"
       ]
     },
     {
