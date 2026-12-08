@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "revision": 1796744424861,
+  "revision": 1796744443434,
   "products": [
     {
       "id": "9a2633b1-19a4-4f4a-9db2-7e1966cc7d9d",
@@ -441,26 +441,6 @@
         "product-images/d2b4cea8-2768-4c1b-ab30-a4ecdeafe988-9de69bd0-3644-40ce-a7be-8893aeb76c2b.jpg",
         "product-images/d2b4cea8-2768-4c1b-ab30-a4ecdeafe988-5a4b541f-915d-4fcb-a539-9bde720a900b.jpg",
         "product-images/d2b4cea8-2768-4c1b-ab30-a4ecdeafe988-5d146461-1194-4519-8a63-c6b6fb1bdef3.jpg"
-      ]
-    },
-    {
-      "id": "7ab25f40-385f-4bc0-a18c-dd1351303d60",
-      "name": "14Prm 256Gb Quốc tế icl ẩn, màn soft oled 07",
-      "category": "an",
-      "condition": ".",
-      "price": 7700000,
-      "old_price": 0,
-      "storage": "256 GB",
-      "battery": 100,
-      "color": "tím",
-      "stock": 1,
-      "warranty": "6 tháng",
-      "limitations": "Quốc tế ẩn icl",
-      "description": "thay màn soft oled, pin thay 100",
-      "updated_at": 1796479518886,
-      "images": [
-        "product-images/7ab25f40-385f-4bc0-a18c-dd1351303d60-81fcf089-d292-4456-a931-82879f2b3fad.jpg",
-        "product-images/7ab25f40-385f-4bc0-a18c-dd1351303d60-41b4d49a-9c33-4560-82b9-2a003e6c970e.jpg"
       ]
     },
     {
