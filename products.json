@@ -1,7 +1,28 @@
 {
   "version": 1,
-  "revision": 1797005988654,
+  "revision": 1797006192594,
   "products": [
+    {
+      "id": "f54584de-e78b-47eb-b8fd-ae6a23a2559e",
+      "name": "14Plus 128Gb Quốc tế ẩn zin 46",
+      "category": "an",
+      "condition": ".",
+      "price": 6000000,
+      "old_price": 0,
+      "storage": "128 GB",
+      "battery": 86,
+      "color": "trắng",
+      "stock": 1,
+      "warranty": "6 tháng",
+      "limitations": "Quốc tế ẩn icl",
+      "description": "",
+      "updated_at": 1797006186764,
+      "images": [
+        "product-images/f54584de-e78b-47eb-b8fd-ae6a23a2559e-8599455d-2478-41b1-9e04-c4c659d5e82e.jpg",
+        "product-images/f54584de-e78b-47eb-b8fd-ae6a23a2559e-071cd319-dbef-47a6-82c7-561026f10fc5.jpg",
+        "product-images/f54584de-e78b-47eb-b8fd-ae6a23a2559e-c9184534-0d1f-4b20-b6ed-9dd622f81e0b.jpg"
+      ]
+    },
     {
       "id": "3add94dc-ea8c-4052-8ddd-c09403ec18f2",
       "name": "16Prm 256Gb lock icl sạch đã độ eid quét như quốc tế, màn soft oled 45",
