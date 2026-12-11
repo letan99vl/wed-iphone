@@ -1,7 +1,28 @@
 {
   "version": 1,
-  "revision": 1797006192594,
+  "revision": 1797006338310,
   "products": [
+    {
+      "id": "18dcd9e1-4c58-4f5d-a396-9184fb351352",
+      "name": "12Prm 128Gb quốc tế ẩn icl màn lưng nát 47",
+      "category": "an",
+      "condition": ".",
+      "price": 3500000,
+      "old_price": 0,
+      "storage": "128 GB",
+      "battery": 96,
+      "color": "vàng",
+      "stock": 1,
+      "warranty": "6 tháng phần cứng",
+      "limitations": "quốc tế ẩn icl",
+      "description": "",
+      "updated_at": 1797006332288,
+      "images": [
+        "product-images/18dcd9e1-4c58-4f5d-a396-9184fb351352-42a89918-7c08-42c3-b06e-48f5617cf45d.jpg",
+        "product-images/18dcd9e1-4c58-4f5d-a396-9184fb351352-d5a17e0f-ccde-463c-8243-9f8d090faf94.jpg",
+        "product-images/18dcd9e1-4c58-4f5d-a396-9184fb351352-73b6134b-3680-4eca-b46b-da91ccdcab71.jpg"
+      ]
+    },
     {
       "id": "f54584de-e78b-47eb-b8fd-ae6a23a2559e",
       "name": "14Plus 128Gb Quốc tế ẩn zin 46",
