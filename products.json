@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "revision": 1797005922873,
+  "revision": 1797005988654,
   "products": [
     {
       "id": "3add94dc-ea8c-4052-8ddd-c09403ec18f2",
@@ -315,27 +315,6 @@
         "product-images/d135568f-013d-4212-a674-b065bf82a129-ea588a5d-876e-418d-9e80-b70468b887a3.jpg",
         "product-images/d135568f-013d-4212-a674-b065bf82a129-7d5ee1a2-5abc-4035-b8f6-f7d1bf0b393d.jpg",
         "product-images/d135568f-013d-4212-a674-b065bf82a129-9248d4d3-1cf5-491d-bade-75e9fefbaa4d.jpg"
-      ]
-    },
-    {
-      "id": "ff3c8a25-355f-46f2-8353-dadc52ce66d6",
-      "name": "15Prm 256Gb bypass màn soft oled 14",
-      "category": "bypass",
-      "condition": "bypass",
-      "price": 8000000,
-      "old_price": 0,
-      "storage": "256 GB",
-      "battery": 83,
-      "color": "titan",
-      "stock": 1,
-      "warranty": "6 tháng",
-      "limitations": "bypass",
-      "description": "",
-      "updated_at": 1796481403746,
-      "images": [
-        "product-images/ff3c8a25-355f-46f2-8353-dadc52ce66d6-9da35b76-8b12-418d-9bb6-84f27d8e3561.jpg",
-        "product-images/ff3c8a25-355f-46f2-8353-dadc52ce66d6-504194ae-c3d8-49f1-aeaf-6c18d034329a.jpg",
-        "product-images/ff3c8a25-355f-46f2-8353-dadc52ce66d6-c93de261-171f-43e2-aef6-1af8680b6566.jpg"
       ]
     },
     {
